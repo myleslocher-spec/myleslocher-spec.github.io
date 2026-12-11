@@ -1,0 +1,6 @@
+baseURL = 'https://myleslocher-spec.github.io/'
+title = 'Myles Locher'
+
+[params]
+  github = 'https://github.com/myleslocher-spec'
+  email = 'locherm1@mymail.nku.edu'
